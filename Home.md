@@ -1,7 +1,7 @@
 # 🔐 프론트엔드스쿨 6기 파이널프로젝트 12조 "이게 무슨12야"
 |김건주|김남진|조수연|
 |------|---|---|
-|<img src="https://github.com/KIMGEUNDU/introduce-likelion6/assets/126174401/9d7c9440-436f-47d3-bf94-19b0450b2cd5" width="200px"/>|<img src="https://github.com/KIMGEUNDU/introduce-likelion6/assets/126174401/4928fa1c-c5c3-4e86-9b27-b04e81f75a37" width="200px"/>|<img src="https://github.com/KIMGEUNDU/introduce-likelion6/assets/126174401/dcf4846a-44ea-479f-a9e1-ed1e2fab091f" width="200px"/>|
+|<img src="https://mblogthumb-phinf.pstatic.net/MjAxODA1MjhfMTA0/MDAxNTI3NDg3MTczOTY5.C2eXPMwTXPN7mN6rhXpLrbLAu36fyR7JDr3Ym8URGl8g.97dxz-n9zjbzgv8KbhDwrICDNbNierqWueC0aRsfgjIg.JPEG.ehfkdl8989/KakaoTalk_Moim_4UjmLsR1AohJhEmSqqNZkX7uHKU0kp.jpg?type=w800" width="200px"/>|<img src="https://i.pinimg.com/564x/3e/ea/d2/3eead28bfe8dbfc41fa76974ee65aa66.jpg" width="200px"/>|<img src="https://mblogthumb-phinf.pstatic.net/MjAyMDAzMDFfMTI0/MDAxNTgzMDYxMTc2Njcz.1ykRubYyyfNut7K52Xeh83gdNeg5aPlswgFzcfb1Btcg.kMeDe8dNolIeW0Ekoj920lebee451-N81AY3mFDOLdIg.JPEG.kimjumal/2.jpg?type=w800" width="200px"/>|
 |[Github](https://github.com/KIMGEUNDU)|[Github](https://github.com/skawls)|[Github](https://github.com/JOSuYeoM)|  
 
 ## 자료  
